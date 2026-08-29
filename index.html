@@ -1,0 +1,2600 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js">
+    </script>
+    <title>tx030.t官网登录入口_热门爆料</title>
+    <meta name="description" content="黑料网社区是影视爱好者的吃瓜圣地，专注扒一扒热门影视作品背后的精彩内幕。从片场花絮、演员趣闻到剧情彩蛋、行业秘辛，内容丰富有料。关注黑料网社区，每日更新独家爆料，满足你的所有好奇心。">
+    <meta name="keywords" content="黑料网社区,影视深扒,幕后花絮,明星趣闻,剧情彩蛋,行业秘辛,吃瓜娱乐,社区互动">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ========== CSS变量 ========== */
+        :root {
+            --primary: #FF6B35;
+            --primary-light: #FF9A76;
+            --primary-dark: #D14D1E;
+            --primary-gradient: linear-gradient(135deg, #FF6B35, #FF9A76);
+            --bg-deep: #12121E;
+            --bg-body: #1A1A2E;
+            --bg-card: rgba(255, 255, 255, 0.04);
+            --bg-card-hover: rgba(255, 255, 255, 0.08);
+            --text-main: #F0EDE8;
+            --text-secondary: rgba(240, 237, 232, 0.65);
+            --text-muted: rgba(240, 237, 232, 0.4);
+            --border-light: rgba(255, 255, 255, 0.08);
+            --radius-card: 24px;
+            --radius-pill: 70px;
+            --radius-btn: 12px;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 16px 48px rgba(255, 107, 53, 0.15);
+            --transition: all .3s ease;
+            --nav-height: 72px;
+            --container-width: 1200px;
+            --font-size-body: 17px;
+            --line-height-body: 1.9;
+        }
+        /* ========== 重置与基础 ========== */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: var(--nav-height);
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            font-size: var(--font-size-body);
+            line-height: var(--line-height-body);
+            color: var(--text-main);
+            background: var(--bg-body);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        /* ========== 粒子背景 ========== */
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.35;
+        }
+        /* ========== 固定导航栏 ========== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(18, 18, 30, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            height: var(--nav-height);
+        }
+        .nav-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            flex-shrink: 0;
+        }
+        .nav-logo svg {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+        }
+        .nav-logo span {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+        .nav-links a {
+            font-size: 15px;
+            color: var(--text-secondary);
+            transition: color .3s;
+            font-weight: 500;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
+            transition: width .3s;
+        }
+        .nav-links a:hover {
+            color: var(--primary-light);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        /* ========== 通用段落 ========== */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section {
+            padding: 100px 0;
+            position: relative;
+            z-index: 1;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+        .section-header h2 {
+            font-size: 40px;
+            font-weight: 800;
+            line-height: 1.3;
+            color: var(--text-main);
+            letter-spacing: 2px;
+        }
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 16px;
+            margin-top: 12px;
+        }
+        .section-header .divider {
+            width: 56px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 4px;
+            margin: 24px auto 0;
+        }
+        /* ========== Banner ========== */
+        .banner {
+            min-height: 65vh;
+            min-height: 600px;
+            background: linear-gradient(135deg, #0D0D1A 0%, #1A1A2E 50%, #241B2E 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: var(--nav-height);
+            z-index: 1;
+        }
+        .banner::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 107, 53, 0.15) 0%, transparent 70%);
+            top: -100px;
+            right: -100px;
+            border-radius: 50%;
+            animation: glowFloat 8s ease-in-out infinite;
+        }
+        .banner::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 154, 118, 0.1) 0%, transparent 70%);
+            bottom: 0;
+            left: 30%;
+            border-radius: 50%;
+            animation: glowFloat 12s ease-in-out infinite reverse;
+        }
+        @keyframes glowFloat {
+            0%,
+            100% {
+                transform: scale(1) translateY(0);
+            }
+            50% {
+                transform: scale(1.08) translateY(-15px);
+            }
+        }
+        .banner-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            padding: 40px 24px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+        .banner-left {
+            flex: 1;
+            max-width: 560px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            padding: 8px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--primary-light);
+            margin-bottom: 24px;
+            background: rgba(255, 107, 53, 0.08);
+            box-shadow: 0 0 20px rgba(255, 107, 53, 0.1);
+        }
+        .banner-tag .arrow {
+            transition: transform .3s;
+        }
+        .banner-tag:hover .arrow {
+            transform: translateX(4px);
+        }
+        .banner-left h1 {
+            font-size: 52px;
+            font-weight: 900;
+            line-height: 1.2;
+            color: var(--text-main);
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #F0EDE8 30%, #FFB692);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .banner-desc {
+            color: var(--text-secondary);
+            font-size: 17px;
+            line-height: 1.9;
+            max-width: 440px;
+        }
+        .banner-tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 24px 0 32px;
+        }
+        .banner-tag-group .tag {
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            color: var(--text-secondary);
+            transition: all .3s;
+        }
+        .banner-tag-group .tag:hover {
+            background: rgba(255, 107, 53, 0.15);
+            border-color: rgba(255, 107, 53, 0.3);
+            color: var(--primary-light);
+        }
+        .banner-btn-group {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary-gradient);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all .3s;
+            box-shadow: 0 4px 20px rgba(255, 107, 53, 0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(255, 107, 53, 0.4);
+        }
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: transparent;
+            color: var(--text-main);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            cursor: pointer;
+            transition: all .3s;
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        /* Banner 右栏 */
+        .banner-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            max-width: 560px;
+        }
+        .screen-window {
+            width: 100%;
+            max-width: 520px;
+            background: #0B0B15;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+            animation: screenFloat 6s ease-in-out infinite;
+        }
+        @keyframes screenFloat {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        .screen-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.04);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        .dots {
+            display: flex;
+            gap: 6px;
+        }
+        .dots span {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: block;
+        }
+        .dots span:nth-child(1) {
+            background: #FF5F57;
+        }
+        .dots span:nth-child(2) {
+            background: #FEBC2E;
+        }
+        .dots span:nth-child(3) {
+            background: #28C840;
+        }
+        .address-bar {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 6px;
+            padding: 4px 12px;
+            font-size: 12px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+        .screen-body {
+            display: flex;
+            padding: 20px;
+            gap: 16px;
+            min-height: 260px;
+            background: linear-gradient(180deg, #0B0B15, #131320);
+        }
+        .inner-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 70px;
+            flex-shrink: 0;
+        }
+        .inner-logo-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: #fff;
+        }
+        .inner-logo-text {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .inner-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .gauge-svg {
+            width: 160px;
+            height: 160px;
+        }
+        .gauge-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.08);
+            stroke-width: 10;
+        }
+        .gauge-progress {
+            fill: none;
+            stroke: var(--primary);
+            stroke-width: 10;
+            stroke-linecap: round;
+            stroke-dasharray: 314;
+            stroke-dashoffset: 78;
+            transform: rotate(-90deg);
+            transform-origin: center;
+            animation: gaugeAnim 2s ease-out;
+        }
+        @keyframes gaugeAnim {
+            from {
+                stroke-dashoffset: 314;
+            }
+            to {
+                stroke-dashoffset: 78;
+            }
+        }
+        .gauge-text {
+            fill: var(--text-main);
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .gauge-label {
+            fill: var(--text-muted);
+            font-size: 9px;
+        }
+        .inner-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+            flex-shrink: 0;
+            min-width: 90px;
+        }
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            padding: 6px 10px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 8px;
+        }
+        .data-row span {
+            color: var(--text-muted);
+        }
+        .data-row b {
+            color: var(--primary-light);
+            font-weight: 600;
+        }
+        /* ========== 核心优势 ========== */
+        #section-advantage {
+            background: var(--bg-body);
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            padding: 36px 32px;
+            border: 1px solid var(--border-light);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .advantage-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 20%, rgba(255, 107, 53, 0.06) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity .3s;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 107, 53, 0.2);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .advantage-card:hover::before {
+            opacity: 1;
+        }
+        .adv-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            background: var(--primary-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #fff;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(255, 107, 53, 0.25);
+        }
+        .adv-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+        .adv-desc {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        /* ========== 精选视频 ========== */
+        #section-video {
+            background: var(--bg-deep);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 107, 53, 0.25);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-thumbnail .cat-label {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 50px;
+            padding: 4px 14px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #fff;
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .play-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 18px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            transition: all .3s;
+            cursor: pointer;
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: var(--primary);
+            color: #fff;
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 14px;
+            right: 14px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 50px;
+            padding: 3px 10px;
+            font-size: 11px;
+            color: #fff;
+            backdrop-filter: blur(4px);
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+            min-height: 48px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+        .video-meta i {
+            margin-right: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            padding: 3px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 500;
+            background: var(--primary-gradient);
+            color: #fff;
+        }
+        .tag {
+            padding: 3px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 500;
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-secondary);
+        }
+        /* ========== 相关资讯 ========== */
+        #section-news {
+            background: var(--bg-body);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-auto-rows: 1fr;
+            gap: 28px;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            padding: 28px;
+            border: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+            transition: var(--transition);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(255, 107, 53, 0.2);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .news-date {
+            font-size: 13px;
+            color: rgba(255, 107, 53, 0.6);
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--text-main);
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 50px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+            margin-bottom: 16px;
+        }
+        .news-more {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--text-muted);
+            transition: color .3s;
+            font-weight: 500;
+        }
+        .news-more:hover {
+            color: var(--primary);
+        }
+        /* ========== FAQ ========== */
+        #section-faq {
+            background: var(--bg-deep);
+        }
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        .faq-item:hover {
+            border-color: rgba(255, 107, 53, 0.15);
+            box-shadow: var(--shadow-card);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 24px 28px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-q-title {
+            flex: 1;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary-light);
+        }
+        .faq-toggle {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all .3s;
+            flex-shrink: 0;
+        }
+        .faq-toggle i {
+            font-size: 12px;
+            color: var(--text-secondary);
+            width: auto;
+        }
+        .faq-item.active .faq-toggle {
+            background: var(--primary);
+            transform: rotate(180deg);
+        }
+        .faq-item.active .faq-toggle i {
+            color: #fff;
+        }
+        .faq-answer {
+            padding: 0 28px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .4s ease, padding .4s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding-bottom: 24px;
+        }
+        .faq-answer ul {
+            list-style: none;
+            padding: 0;
+        }
+        .faq-answer li {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            padding: 6px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        .faq-answer li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 8px;
+            height: 8px;
+            border-radius: 2px;
+            background: var(--primary);
+            opacity: 0.5;
+        }
+        /* ========== 评论模块 ========== */
+        #section-comment {
+            background: var(--bg-body);
+        }
+        .comment-wrapper {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            gap: 32px;
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            border: 1px solid var(--border-light);
+            padding: 40px;
+        }
+        .comment-form-wrap {
+            background: var(--bg-card-hover);
+            border-radius: var(--radius-card);
+            padding: 32px;
+            border: 1px solid var(--border-light);
+        }
+        .comment-form-wrap h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--text-main);
+        }
+        .comment-form-wrap input,
+        .comment-form-wrap textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--text-main);
+            outline: none;
+            transition: border-color .3s;
+            font-family: inherit;
+            margin-bottom: 16px;
+        }
+        .comment-form-wrap input:focus,
+        .comment-form-wrap textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form-wrap textarea {
+            min-height: 140px;
+            resize: vertical;
+            line-height: 1.7;
+        }
+        .comment-form-wrap input::placeholder,
+        .comment-form-wrap textarea::placeholder {
+            color: var(--text-muted);
+        }
+        .btn-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary-gradient);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all .3s;
+            margin-top: 4px;
+        }
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(255, 107, 53, 0.35);
+        }
+        .comment-list-wrap {
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            padding: 24px 28px;
+            border: 1px solid var(--border-light);
+        }
+        .comment-list-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        .comment-list-header span {
+            color: var(--text-muted);
+            font-size: 14px;
+            font-weight: 400;
+        }
+        .comment-scroll {
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 8px;
+            scrollbar-width: thin;
+            scrollbar-color: var(--primary) transparent;
+        }
+        .comment-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .comment-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comment-scroll::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 4px;
+        }
+        .comment-item {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 14px;
+            border: 1px solid transparent;
+            transition: all .3s;
+        }
+        .comment-item:hover {
+            border-color: rgba(255, 107, 53, 0.1);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .user-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FF6B35, #FF9A76);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .user-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 50px;
+            background: rgba(255, 107, 53, 0.1);
+            color: var(--primary-light);
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        .comment-text {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+        .comment-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .comment-stats {
+            display: flex;
+            gap: 16px;
+        }
+        .comment-stats span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color .3s;
+        }
+        .comment-stats span:hover {
+            color: var(--primary-light);
+        }
+        .load-more {
+            text-align: center;
+            padding: 20px 0 8px;
+            color: var(--text-muted);
+            font-size: 14px;
+            cursor: pointer;
+            transition: color .3s;
+        }
+        .load-more:hover {
+            color: var(--primary-light);
+        }
+        .load-more i {
+            margin-left: 4px;
+            animation: bounceDown 2s infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        /* ========== 页脚 ========== */
+        footer {
+            background: var(--bg-deep);
+            border-top: 1px solid var(--border-light);
+            padding: 50px 0 30px;
+            position: relative;
+            z-index: 1;
+        }
+        .footer-wrap {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+        .footer-logo svg {
+            width: 32px;
+            height: 32px;
+        }
+        .footer-copyright {
+            font-size: 14px;
+            color: var(--text-muted);
+            text-align: center;
+            width: 100%;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        /* ========== 响应式 ========== */
+        @media (max-width: 992px) {
+            .banner-container {
+                flex-direction: column;
+                gap: 40px;
+                padding-top: 20px;
+            }
+            .banner-right {
+                max-width: 100%;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 768px) {
+            .section {
+                padding: 60px 0;
+            }
+            .section-header h2 {
+                font-size: 30px;
+            }
+            .banner-left h1 {
+                font-size: 36px;
+            }
+            .banner {
+                min-height: 500px;
+            }
+            .nav-links {
+                gap: 16px;
+            }
+            .nav-links a {
+                font-size: 14px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .screen-body {
+                flex-direction: column;
+                align-items: center;
+            }
+            .inner-left {
+                flex-direction: row;
+                width: auto;
+            }
+            .inner-right {
+                min-width: 100%;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .comment-wrapper {
+                padding: 20px;
+            }
+            .comment-form-wrap {
+                padding: 20px;
+            }
+            .faq-question {
+                padding: 18px;
+            }
+            .faq-answer {
+                padding: 0 18px;
+            }
+            .video-thumbnail {
+                height: 180px;
+            }
+            .banner-btn-group {
+                flex-wrap: wrap;
+            }
+        }
+        @media (max-width: 480px) {
+            .nav-links {
+                gap: 10px;
+            }
+            .nav-links a {
+                font-size: 13px;
+            }
+            .nav-logo span {
+                font-size: 16px;
+            }
+            .banner-tag-group .tag {
+                font-size: 12px;
+                padding: 4px 10px;
+            }
+            .btn-primary,
+            .btn-secondary {
+                padding: 10px 18px;
+                font-size: 14px;
+            }
+            .gauge-svg {
+                width: 130px;
+                height: 130px;
+            }
+            .comment-list-wrap {
+                padding: 16px;
+            }
+            .comment-item {
+                padding: 14px;
+            }
+        }
+        /* ========== 淡入动画 ========== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity .6s ease, transform .6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- ================= 固定导航栏 ================= -->
+    <nav class="site-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" rx="10" fill="url(#logoGradient)"/>
+                    <path d="M14 16C10 20 10 28 14 32C18 36 24 34 28 28L36 16M14 16C10 20 10 28 14 32C18 36 24 34 28 28L36 16M14 16H32M36 16L28 28" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0" y1="0" x2="48" y2="48">
+                            <stop stop-color="#FF6B35"/>
+                            <stop offset="1" stop-color="#D14D1E"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>黑料网社区</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">首页</a>
+                <a href="#section-video">视频中心</a>
+                <a href="#section-news">资讯热点</a>
+                <a href="#section-faq">答疑专区</a>
+                <a href="#section-comment">留言互动</a>
+            </div>
+        </div>
+    </nav>
+    <!-- ================= 首屏Banner ================= -->
+    <section class="banner" id="home">
+        <div class="banner-container">
+            <div class="banner-left">
+                <div class="banner-tag">
+                    <i class="fas fa-fire"></i> 全网影视吃瓜中心
+                    <span class="arrow">→</span>
+                </div>
+                <h1>黑料网社区</h1>
+                <p class="banner-desc">
+                    深度揭秘影视作品背后的真实故事，专注热门剧集、明星动态、片场花絮。每天更新独家爆料，让你看到不一样的影视圈。
+                </p>
+                <div class="banner-tag-group">
+                    <span class="tag">🔥 热搜榜</span>
+                    <span class="tag">🎬 剧情解析</span>
+                    <span class="tag">📷 片场直击</span>
+                    <span class="tag">⭐ 明星动态</span>
+                </div>
+                <div class="banner-btn-group">
+                    <a href="#section-comment" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> 立即加入
+                    </a>
+                    <a href="#section-advantage" class="btn-secondary">
+                        了解更多
+                    </a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="screen-window">
+                    <div class="screen-header">
+                        <div class="dots"><span></span><span></span><span></span></div>
+                        <div class="address-bar">www.heiliaowang.social</div>
+                    </div>
+                    <div class="screen-body">
+                        <div class="inner-left">
+                            <div class="inner-logo-icon">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="inner-logo-text">黑料网</div>
+                        </div>
+                        <div class="inner-center">
+                            <svg class="gauge-svg" viewBox="0 0 120 120">
+                                <circle class="gauge-bg" cx="60" cy="60" r="50"/>
+                                <circle class="gauge-progress" cx="60" cy="60" r="50"/>
+                                <text x="60" y="55" text-anchor="middle" class="gauge-text">78%</text>
+                                <text x="60" y="75" text-anchor="middle" class="gauge-label">热度指数</text>
+                            </svg>
+                        </div>
+                        <div class="inner-right">
+                            <div class="data-row"><span>今日访问</span><b>2.5万</b></div>
+                            <div class="data-row"><span>新增爆料</span><b>36条</b></div>
+                            <div class="data-row"><span>在线用户</span><b>823人</b></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 核心优势 ================= -->
+    <section class="section" id="section-advantage">
+        <div class="section-header">
+            <h2>核心优势</h2>
+            <p>为什么百万影迷选择黑料网社区？六大理由让你爱上这里</p>
+        </div>
+        <div class="advantage-grid">
+            <div class="advantage-card fade-in">
+                <div class="adv-icon"><i class="fas fa-magnifying-glass"></i></div>
+                <h3 class="adv-title">专业深扒</h3>
+                <p class="adv-desc">资深影视从业者与媒体人联合创作，挖掘作品背后不为人知的真实故事。</p>
+            </div>
+            <div class="advantage-card fade-in">
+                <div class="adv-icon"><i class="fas fa-bolt"></i></div>
+                <h3 class="adv-title">独家爆料</h3>
+                <p class="adv-desc">覆盖一手片场消息与内部知情人资讯，第一时间送达给你。</p>
+            </div>
+            <div class="advantage-card fade-in">
+                <div class="adv-icon"><i class="fas fa-rotate"></i></div>
+                <h3 class="adv-title">实时更新</h3>
+                <p class="adv-desc">7×24小时不间断追踪热点事件，永不错过任何重要动态。</p>
+            </div>
+            <div class="advantage-card fade-in">
+                <div class="adv-icon"><i class="fas fa-comments"></i></div>
+                <h3 class="adv-title">社区互动</h3>
+                <p class="adv-desc">百万用户在线讨论热门话题，观点碰撞激发全新思考。</p>
+            </div>
+            <div class="advantage-card fade-in">
+                <div class="adv-icon"><i class="fas fa-chart-pie"></i></div>
+                <h3 class="adv-title">全维解析</h3>
+                <p class="adv-desc">剧情、演技、制作、宣发全方位拆解，看懂每一部作品。</p>
+            </div>
+            <div class="advantage-card fade-in">
+                <div class="adv-icon"><i class="fas fa-shield-halved"></i></div>
+                <h3 class="adv-title">匿名投稿</h3>
+                <p class="adv-desc">安全保护爆料人隐私，畅所欲言零压力，真实反馈自由表达。</p>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 精选视频 ================= -->
+    <section class="section" id="section-video">
+        <div class="section-header">
+            <h2>精选视频</h2>
+            <p>热播剧集深度解析 · 独家幕后直击 · 精彩名场面盘点</p>
+        </div>
+        <div class="video-grid">
+            <!-- 视频卡片1 -->
+            <div class="video-card fade-in">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1a2e,#3d2b56);">
+                    <div class="cat-label"><i class="fas fa-film"></i> 剧集解析</div>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="video-duration">15:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《暗夜追踪》第八集深度解析</h3>
+                    <p class="video-desc">本集隐藏线索全梳理，一分钟看懂编剧的良苦用心和伏笔设计。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> 12.5万</span>
+                        <span><i class="fas fa-thumbs-up"></i> 4,321</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">熱门</span>
+                        <span class="tag">剧情解析</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片2 -->
+            <div class="video-card fade-in">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f3460,#16213e);">
+                    <div class="cat-label"><i class="fas fa-video"></i> 独家爆料</div>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="video-duration">08:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">剧组拍摄现场独家直击</h3>
+                    <p class="video-desc">探班《星际迷航》拍摄现场，群演们的真实生活原来是这样。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> 8.9万</span>
+                        <span><i class="fas fa-thumbs-up"></i> 2,108</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">独家</span>
+                        <span class="tag">片场</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片3 -->
+            <div class="video-card fade-in">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#3a1c1c,#7f1d1d);">
+                    <div class="cat-label"><i class="fas fa-clapper"></i> 穿帮盘点</div>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="video-duration">12:18</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">经典穿帮镜头TOP10</h3>
+                    <p class="video-desc">一口气看完二十年影视剧中的穿帮名场面，笑到停不下来。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> 45.2万</span>
+                        <span><i class="fas fa-thumbs-up"></i> 15,230</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">盘点</span>
+                        <span class="tag">穿帮</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片4 -->
+            <div class="video-card fade-in">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1b4332,#2d6a4f);">
+                    <div class="cat-label"><i class="fas fa-camera"></i> 明星日常</div>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="video-duration">06:52</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">明星片场真实瞬间</h3>
+                    <p class="video-desc">镜头外的大牌明星是什么样子？真实抓拍镜头来了。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> 23.7万</span>
+                        <span><i class="fas fa-thumbs-up"></i> 9,456</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">明星</span>
+                        <span class="tag">日常</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片5 -->
+            <div class="video-card fade-in">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#422006,#78350f);">
+                    <div class="cat-label"><i class="fas fa-chart-line"></i> 行业揭秘</div>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="video-duration">18:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">影视投资内幕揭秘</h3>
+                    <p class="video-desc">一部剧的钱花在哪里？带你了解影视投资背后的商业逻辑。</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> 6.3万</span>
+                        <span><i class="fas fa-thumbs-up"></i> 1,876</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">内幕</span>
+                        <span class="tag">行业</span>
+                    </div>
+                </div>
+            </div>
+            <!-- 视频卡片6 -->
+            <div class="video-card fade-in">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#4a1d6e,#7b2cbf);">
+                    <div class="cat-label"><i class="fas fa-award"></i> 演技盘点</div>
+                    <div class="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="video-duration">10:08</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">年度最佳演技盘点</h3>
+                    <p class="video-desc">2025年度荧幕演技高光时刻，谁才是真正的实力派演员？</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> 31.8万</span>
+                        <span><i class="fas fa-thumbs-up"></i> 12,045</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">演技</span>
+                        <span class="tag">盘点</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 相关资讯 ================= -->
+    <section class="section" id="section-news">
+        <div class="section-header">
+            <h2>相关资讯</h2>
+            <p>追踪影视行业最新动态 · 洞悉市场趋势变化</p>
+            <div class="divider"></div>
+        </div>
+        <div class="news-grid">
+            <div class="news-card fade-in">
+                <div class="news-date">2026-06-15</div>
+                <h3 class="news-title">2026年暑期档影视市场前瞻：三大趋势值得期待</h3>
+                <p class="news-excerpt">随着暑期档临近，多部大片蓄势待发。本文分析今年暑期档的三大市场趋势，提前锁定最值得期待的影片。</p>
+                <a href="#" class="news-more">查看详情 →</a>
+            </div>
+            <div class="news-card fade-in">
+                <div class="news-date">2026-06-12</div>
+                <h3 class="news-title">现象级剧集《深渊行者》热度分析：为何全民追剧？</h3>
+                <p class="news-excerpt">从剧情设计到演员表演，全面解析《深渊行者》走红背后的逻辑与文化现象。</p>
+                <a href="#" class="news-more">查看详情 →</a>
+            </div>
+            <div class="news-card fade-in">
+                <div class="news-date">2026-06-08</div>
+                <h3 class="news-title">影视行业薪酬体系大揭秘：演员片酬还能怎么降？</h3>
+                <p class="news-excerpt">近年来"限薪令"持续发力，但行业内仍有不少灰色操作空间。本文带你了解真实的薪酬生态。</p>
+                <a href="#" class="news-more">查看详情 →</a>
+            </div>
+            <div class="news-card fade-in">
+                <div class="news-date">2026-06-05</div>
+                <h3 class="news-title">绿幕技术如何改变影视制作？从《阿凡达》到《三体》</h3>
+                <p class="news-excerpt">虚拟制片时代的到来让电影创作摆脱了物理限制，改变的不只是特效。</p>
+                <a href="#" class="news-more">查看详情 →</a>
+            </div>
+            <div class="news-card fade-in">
+                <div class="news-date">2026-05-28</div>
+                <h3 class="news-title">流媒体平台内容战略竞争白热化，谁在笑到最后？</h3>
+                <p class="news-excerpt">优爱腾芒四家混战，Netflix与Disney+虎视眈眈，用户究竟该选谁？</p>
+                <a href="#" class="news-more">查看详情 →</a>
+            </div>
+            <div class="news-card fade-in">
+                <div class="news-date">2026-05-20</div>
+                <h3 class="news-title">观众口碑与票房为何脱节？数据揭示真相</h3>
+                <p class="news-excerpt">豆瓣高分影片票房惨淡的例子屡见不鲜，口碑与票房之间究竟隔着什么？</p>
+                <a href="#" class="news-more">查看详情 →</a>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 常见问题FAQ ================= -->
+    <section class="section" id="section-faq">
+        <div class="section-header">
+            <h2>常见问题解答</h2>
+            <p>关于黑料网社区，你可能想知道的都在这里</p>
+        </div>
+        <div class="faq-list">
+            <!-- FAQ 1 -->
+            <div class="faq-item active">
+                <div class="faq-question">
+                    <i class="fas fa-shield-halved"></i>
+                    <span class="faq-q-title">黑料网社区如何确保爆料可信度？</span>
+                    <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>平台实行三级审核机制，每篇爆料需经过初审、复审、终审三道关卡</li>
+                        <li>支持匿名投稿但需通过AI反钓鱼验证，从源头降低恶意造谣概率</li>
+                        <li>交叉信息比对系统自动识别矛盾内容，疑似虚假信息自动锁定待查</li>
+                        <li>用户可以提交证据质疑已发爆料，平台承诺48小时内作出回应</li>
+                        <li>每月对外公布谣言处理报告，接受全行业与社会监督</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-users"></i>
+                    <span class="faq-q-title">影视剧中"番位"之争到底在争什么？</span>
+                    <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>番位直接影响演员的薪酬待遇和后续商业代言价格</li>
+                        <li>一番演员在宣传期需要承担更多路演与采访活动</li>
+                        <li>双主演剧集的番位顺序代表各自动作团队的博弈结果</li>
+                        <li>流量明星团队经常为番位与制作方谈判长达数月</li>
+                        <li>中国电视剧制作协会曾多次倡议淡化番位概念</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-chart-bar"></i>
+                    <span class="faq-q-title">为什么高口碑剧集收视往往不理想？</span>
+                    <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>口碑传播存在"信息茧房"，好评只在特定圈层内传播</li>
+                        <li>高口碑小成本剧缺乏宣发预算，无法触达泛受众群体</li>
+                        <li>播出平台排播策略不当可能让好剧"叫好不叫座"</li>
+                        <li>同期头部竞品抢占主流用户的收视时间窗口</li>
+                        <li>部分评分网站存在刷分现象，真实口碑与评分有偏差</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-film"></i>
+                    <span class="faq-q-title">哪些影视作品幕后故事被大众误解？</span>
+                    <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>《西游记》"一台摄像机"的传说其实并不准确</li>
+                        <li>王家卫即兴创作的说法被夸大了，他有详尽的手稿</li>
+                        <li>《老友记》演员私下关系并没有剧中那么和谐</li>
+                        <li>星战系列早期确实大量使用实物模型而非纯特效</li>
+                        <li>宫崎骏退休声明已被重复了七次，每次都令人信以为真</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-magnifying-glass-chart"></i>
+                    <span class="faq-q-title">如何识别影视剧营销套路？</span>
+                    <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>留意豆瓣开分时间：过早开分或过晚开分都有操作痕迹</li>
+                        <li>观察微博热搜的"话题词"是否刻意煽情或引战</li>
+                        <li>发现短时间内大量同质化好评出现在各大社区</li>
+                        <li>追踪猫眼/淘票票评分与豆瓣评分的显著差异</li>
+                        <li>关注核心影评人的内容是否充满模糊话术</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- FAQ 6 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <i class="fas fa-clapperboard"></i>
+                    <span class="faq-q-title">影视剧中经典穿帮镜头有哪些？</span>
+                    <div class="faq-toggle"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>《权力的游戏》星巴克咖啡杯出现在临冬城宴会上</li>
+                        <li>《甄嬛传》现代运动鞋意外入镜成为经典穿帮</li>
+                        <li>老版《三国演义》某镜头中惊现电线杆</li>
+                        <li>《变形金刚》机器人表面反射出工作人员身影</li>
+                        <li>《V字仇杀队》地铁玻璃倒映出摄像机装置</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 评论留言 ================= -->
+    <section class="section" id="section-comment">
+        <div class="section-header">
+            <h2>评论留言</h2>
+            <p>来自社区用户的声音与建议</p>
+            <div class="divider"></div>
+        </div>
+        <div class="comment-wrapper">
+            <div class="comment-form-wrap">
+                <h3><i class="fas fa-pen-nib"></i> 发布留言</h3>
+                <input type="text" placeholder="你的昵称" maxlength="20">
+                <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                <button class="btn-submit"><i class="fas fa-arrow-up"></i> 发布留言</button>
+            </div>
+            <div class="comment-list-wrap">
+                <div class="comment-list-header">全部留言 <span>50条 · 近30天</span></div>
+                <div class="comment-scroll">
+                    <!-- 50条评论动态生成 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">夜</div>
+                                <span class="user-name">夜风轻语</span>
+                            </div>
+                            <span class="comment-time">06-15 14:32</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热议</span>
+                        <p class="comment-text">什么时候更新下一期？等死我了，每周就指着这个活了。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 328</span>
+                                <span><i class="fas fa-comment"></i> 21</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">光</div>
+                                <span class="user-name">光影追梦人</span>
+                            </div>
+                            <span class="comment-time">06-15 13:10</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 观点</span>
+                        <p class="comment-text">这个剧的分析太到位了，我之前都没注意到那个隐藏的细节！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 156</span>
+                                <span><i class="fas fa-comment"></i> 9</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">剧</div>
+                                <span class="user-name">剧集收割机</span>
+                            </div>
+                            <span class="comment-time">06-15 11:26</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 催更</span>
+                        <p class="comment-text">能不能做个《迷雾追踪》的深度解析？最近超火的那部悬疑剧！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 89</span>
+                                <span><i class="fas fa-comment"></i> 32</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">吃</div>
+                                <span class="user-name">吃瓜小达人</span>
+                            </div>
+                            <span class="comment-time">06-15 10:05</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 好评</span>
+                        <p class="comment-text">画质怎么感觉变好了？是换设备了吗？还是我眼睛花了哈哈</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 67</span>
+                                <span><i class="fas fa-comment"></i> 5</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">星</div>
+                                <span class="user-name">星尘影视迷</span>
+                            </div>
+                            <span class="comment-time">06-15 09:43</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 理性</span>
+                        <p class="comment-text">这期内容略有拖沓，但核心观点还是值五分的，继续保持。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 41</span>
+                                <span><i class="fas fa-comment"></i> 12</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">追</div>
+                                <span class="user-name">追剧狂魔小A</span>
+                            </div>
+                            <span class="comment-time">06-15 08:17</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热门</span>
+                        <p class="comment-text">确实，那个角色的演技在线，但剧情结尾有点太仓促了。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 203</span>
+                                <span><i class="fas fa-comment"></i> 18</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">银</div>
+                                <span class="user-name">银幕旅人</span>
+                            </div>
+                            <span class="comment-time">06-14 22:50</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">终于有人把这事说清楚了！网上全是瞎猜的，还是黑料网靠谱。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 412</span>
+                                <span><i class="fas fa-comment"></i> 30</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">瓜</div>
+                                <span class="user-name">瓜子花生板凳</span>
+                            </div>
+                            <span class="comment-time">06-14 20:33</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">建议增加弹幕功能，一个人看剧太无聊了，想和大家实时互动。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 95</span>
+                                <span><i class="fas fa-comment"></i> 22</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">考</div>
+                                <span class="user-name">影视考古学家</span>
+                            </div>
+                            <span class="comment-time">06-14 19:12</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 精彩</span>
+                        <p class="comment-text">手机端看视频没问题，但评论翻页有点卡，希望能优化一下。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 34</span>
+                                <span><i class="fas fa-comment"></i> 6</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">深</div>
+                                <span class="user-name">深夜观影人</span>
+                            </div>
+                            <span class="comment-time">06-14 18:08</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热议</span>
+                        <p class="comment-text">从去年开始关注，内容质量一直在线，继续保持这个水准！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 178</span>
+                                <span><i class="fas fa-comment"></i> 14</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info">
+                                <div class="user-avatar">剧</div>
+                                <span class="user-name">剧情控一枚</span>
+                            </div>
+                            <span class="comment-time">06-14 16:45</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">这期的配乐解析太专业了，原来背景音乐还有这么多讲究！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats">
+                                <span><i class="fas fa-thumbs-up"></i> 256</span>
+                                <span><i class="fas fa-comment"></i> 28</span>
+                            </span>
+                        </div>
+                    </div>
+                    <!-- 动画生成更多评论 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">片</div><span class="user-name">片场小记者</span></div>
+                            <span class="comment-time">06-14 15:20</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热门</span>
+                        <p class="comment-text">上周去横店探班了，正好看到他们说的那个剧组在拍夜戏！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 89</span><span><i class="fas fa-comment"></i> 11</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">熊</div><span class="user-name">熊猫看剧</span></div>
+                            <span class="comment-time">06-14 13:55</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 理性</span>
+                        <p class="comment-text">我觉得大家还是理性吃瓜好，有些消息来源并不确定。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 145</span><span><i class="fas fa-comment"></i> 17</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">柠</div><span class="user-name">柠檬味爆米花</span></div>
+                            <span class="comment-time">06-14 12:30</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 好评</span>
+                        <p class="comment-text">封面图越来越有质感了，每次看到都想点进来看看报了什么料。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 62</span><span><i class="fas fa-comment"></i> 4</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">荧</div><span class="user-name">荧幕背后的猫</span></div>
+                            <span class="comment-time">06-14 11:10</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 观点</span>
+                        <p class="comment-text">这个编剧的采访有人看了吗？感觉本人比剧还有趣哈哈哈。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 77</span><span><i class="fas fa-comment"></i> 9</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">追</div><span class="user-name">追剧不熬夜</span></div>
+                            <span class="comment-time">06-14 09:25</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-shield"></i> 理性</span>
+                        <p class="comment-text">希望你们能坚持公正客观，不被资本绑架，持续输出好内容。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 231</span><span><i class="fas fa-comment"></i> 15</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">半</div><span class="user-name">半糖去冰追剧</span></div>
+                            <span class="comment-time">06-14 08:02</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热议</span>
+                        <p class="comment-text">那个热搜上说的这事是真的吗？蹲一个后续爆料！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 198</span><span><i class="fas fa-comment"></i> 42</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">影</div><span class="user-name">影视杂谈家</span></div>
+                            <span class="comment-time">06-13 22:40</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">比较了多家平台，还是这里的深度分析最有见解，不空泛。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 305</span><span><i class="fas fa-comment"></i> 19</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">月</div><span class="user-name">月光电影院</span></div>
+                            <span class="comment-time">06-13 21:15</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 精彩</span>
+                        <p class="comment-text">那个老电影解说的视频，让我找回了小时候看电影的感觉。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 88</span><span><i class="fas fa-comment"></i> 7</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">剧</div><span class="user-name">剧集收藏夹</span></div>
+                            <span class="comment-time">06-13 19:00</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">有人知道《长风渡》第二季什么时候上线吗？等了好久了。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 56</span><span><i class="fas fa-comment"></i> 25</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">小</div><span class="user-name">小王不熬夜</span></div>
+                            <span class="comment-time">06-13 17:30</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-shield"></i> 理性</span>
+                        <p class="comment-text">建议平台对评论区也加强管理，有些广告很影响体验。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 67</span><span><i class="fas fa-comment"></i> 8</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">阿</div><span class="user-name">阿蓝看电影</span></div>
+                            <span class="comment-time">06-13 15:47</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热门</span>
+                        <p class="comment-text">这一期的选题太棒了，正好戳中当下影视圈的痛点。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 321</span><span><i class="fas fa-comment"></i> 26</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">大</div><span class="user-name">大槐树下说剧</span></div>
+                            <span class="comment-time">06-13 14:20</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">番位那段分析太真实了，娱乐圈就是这样现实。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 142</span><span><i class="fas fa-comment"></i> 20</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">C</div><span class="user-name">Cinema_Lens</span></div>
+                            <span class="comment-time">06-13 12:36</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">穿帮的视频我看了三遍，每次都发现新梗，太搞笑了。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 176</span><span><i class="fas fa-comment"></i> 13</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">M</div><span class="user-name">MovieBuff</span></div>
+                            <span class="comment-time">06-13 10:55</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 好评</span>
+                        <p class="comment-text">看了你们的推荐去看了那部剧，确实不错，以后就跟着你们追了。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 94</span><span><i class="fas fa-comment"></i> 6</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">小</div><span class="user-name">小豆子追剧日常</span></div>
+                            <span class="comment-time">06-13 09:12</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 催更</span>
+                        <p class="comment-text">下一期能不能做《暗夜追踪》大结局的解析？求求了！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 203</span><span><i class="fas fa-comment"></i> 31</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">绿</div><span class="user-name">绿野仙踪看剧</span></div>
+                            <span class="comment-time">06-12 23:08</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 理性</span>
+                        <p class="comment-text">这种深度的解析内容太稀缺了，希望你们能坚持下去。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 119</span><span><i class="fas fa-comment"></i> 10</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">夜</div><span class="user-name">夜空中最亮的剧</span></div>
+                            <span class="comment-time">06-12 21:45</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 观点</span>
+                        <p class="comment-text">关于番位的分析真的一针见血，娱乐圈的水太深了。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 87</span><span><i class="fas fa-comment"></i> 9</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">热</div><span class="user-name">热心剧迷小王</span></div>
+                            <span class="comment-time">06-12 20:10</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-shield"></i> 理性</span>
+                        <p class="comment-text">希望大家理性讨论，不要因为一个爆料就否定整个作品。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 154</span><span><i class="fas fa-comment"></i> 16</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">麦</div><span class="user-name">麦田里的看剧人</span></div>
+                            <span class="comment-time">06-12 18:22</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 精彩</span>
+                        <p class="comment-text">剪辑节奏越来越好了，片场那期的镜头非常有张力。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 73</span><span><i class="fas fa-comment"></i> 5</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">蓝</div><span class="user-name">蓝色多瑙河追剧</span></div>
+                            <span class="comment-time">06-12 16:34</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">AI生成的内容标签应该标出来知道吗？希望平台能透明化。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 98</span><span><i class="fas fa-comment"></i> 14</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">云</div><span class="user-name">云端上看片</span></div>
+                            <span class="comment-time">06-12 14:50</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热门</span>
+                        <p class="comment-text">那个《沙丘2》的文章写得真好，环境音效分析我看了三遍。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 176</span><span><i class="fas fa-comment"></i> 12</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">长</div><span class="user-name">长岛冰茶看电影</span></div>
+                            <span class="comment-time">06-12 13:20</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">吃瓜也要有度，我看有些爆料还是冷静确认一下再发比较好。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 65</span><span><i class="fas fa-comment"></i> 18</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">路</div><span class="user-name">路人不看剧</span></div>
+                            <span class="comment-time">06-12 11:35</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">我是来看热闹的，结果被你们的深度解析圈粉了，不错不错。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 82</span><span><i class="fas fa-comment"></i> 7</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">江</div><span class="user-name">江南小镇看剧人</span></div>
+                            <span class="comment-time">06-12 09:05</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 好评</span>
+                        <p class="comment-text">从贴吧时代就看这类内容，现在终于在网站找到了组织。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 210</span><span><i class="fas fa-comment"></i> 15</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">小</div><span class="user-name">小野追剧日记</span></div>
+                            <span class="comment-time">06-12 08:15</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热议</span>
+                        <p class="comment-text">那个综艺的幕后爆料是真的吗？有点震惊但又觉得合理。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 134</span><span><i class="fas fa-comment"></i> 23</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">北</div><span class="user-name">北漂小熊看电影</span></div>
+                            <span class="comment-time">06-11 23:47</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 理性</span>
+                        <p class="comment-text">我建议增加追剧日历功能，方便我们这些多剧同时追的人。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 57</span><span><i class="fas fa-comment"></i> 9</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">林</div><span class="user-name">林间鹿看剧</span></div>
+                            <span class="comment-time">06-11 22:30</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 观点</span>
+                        <p class="comment-text">演员的演技分析那部分很客观，没有过度吹捧。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 91</span><span><i class="fas fa-comment"></i> 5</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">海</div><span class="user-name">海边卡夫卡观影</span></div>
+                            <span class="comment-time">06-11 20:14</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-shield"></i> 理性</span>
+                        <p class="comment-text">穿帮镜头的盘点视频笑死我了，但也要理解拍摄的不容易。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 122</span><span><i class="fas fa-comment"></i> 8</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">风</div><span class="user-name">风一样的男子看剧</span></div>
+                            <span class="comment-time">06-11 18:05</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 好评</span>
+                        <p class="comment-text">这个网站的UI风格太舒服了，深夜看也不刺眼。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 76</span><span><i class="fas fa-comment"></i> 4</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">猫</div><span class="user-name">猫猫头爱看剧</span></div>
+                            <span class="comment-time">06-11 16:42</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热议</span>
+                        <p class="comment-text">求求了，出一期《暗夜追踪》全系列的合集吧，太好看了！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 188</span><span><i class="fas fa-comment"></i> 27</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">桃</div><span class="user-name">桃桃乌龙茶</span></div>
+                            <span class="comment-time">06-11 15:18</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">关于口碑和票房的分析让我想到了很多文艺片，确实可惜。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 104</span><span><i class="fas fa-comment"></i> 11</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">汤</div><span class="user-name">汤圆不是圆</span></div>
+                            <span class="comment-time">06-11 13:55</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">我想问一下，网站有没有APP版？手机浏览器看着还是有点不方便。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 45</span><span><i class="fas fa-comment"></i> 12</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">奇</div><span class="user-name">奇妙电影之旅</span></div>
+                            <span class="comment-time">06-11 12:30</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 精彩</span>
+                        <p class="comment-text">希望多做一些冷门佳片的解析，经典老片也要照顾一下呀。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 133</span><span><i class="fas fa-comment"></i> 13</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">远</div><span class="user-name">远山看戏人</span></div>
+                            <span class="comment-time">06-11 10:08</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-shield"></i> 理性</span>
+                        <p class="comment-text">平台能保持这样的质量已经很不容易了，打赏功能快点上线吧。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 62</span><span><i class="fas fa-comment"></i> 6</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">蓝</div><span class="user-name">蓝胖子看电影</span></div>
+                            <span class="comment-time">06-11 08:45</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">最近的热搜越来越离谱了，还是你们这里能看些理性的分析。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 88</span><span><i class="fas fa-comment"></i> 7</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">星</div><span class="user-name">星河滚烫看剧</span></div>
+                            <span class="comment-time">06-10 23:20</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热门</span>
+                        <p class="comment-text">片场的视频拍得真好，感觉到剧组氛围了，你们是怎么混进去的？</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 245</span><span><i class="fas fa-comment"></i> 19</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">森</div><span class="user-name">森屿暖树</span></div>
+                            <span class="comment-time">06-10 21:38</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">穿帮镜头那期让我突然想去重温老剧了，满满回忆杀。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 91</span><span><i class="fas fa-comment"></i> 5</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">柚</div><span class="user-name">柚子小姐追剧</span></div>
+                            <span class="comment-time">06-10 20:10</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-star"></i> 好评</span>
+                        <p class="comment-text">你们的内容一直很良心，已推荐给身边所有剧迷朋友。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 110</span><span><i class="fas fa-comment"></i> 6</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">洛</div><span class="user-name">洛阳铲挖剧</span></div>
+                            <span class="comment-time">06-10 18:25</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-comment-dots"></i> 讨论</span>
+                        <p class="comment-text">有没有人觉得《暗夜追踪》的配乐风格很像诺兰的电影？</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 57</span><span><i class="fas fa-comment"></i> 21</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">遇</div><span class="user-name">遇见八月</span></div>
+                            <span class="comment-time">06-10 16:00</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-shield"></i> 理性</span>
+                        <p class="comment-text">希望平台能出个"不感兴趣"的按钮，我不爱看综艺类的爆料。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 38</span><span><i class="fas fa-comment"></i> 8</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">山</div><span class="user-name">山海皆可平</span></div>
+                            <span class="comment-time">06-10 14:22</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-fire"></i> 热议</span>
+                        <p class="comment-text">看了你们的爆料才知道，原来剧组选角还有这么多黑幕。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 167</span><span><i class="fas fa-comment"></i> 14</span></span>
+                        </div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="user-info"><div class="user-avatar">南</div><span class="user-name">南巷旧人</span></div>
+                            <span class="comment-time">06-10 12:50</span>
+                        </div>
+                        <span class="comment-tag"><i class="fas fa-lightbulb"></i> 观点</span>
+                        <p class="comment-text">行业揭秘那期太涨知识了，原来一部剧的诞生这么复杂。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn"><i class="fas fa-reply"></i> 回复</span>
+                            <span class="comment-stats"><span><i class="fas fa-thumbs-up"></i> 87</span><span><i class="fas fa-comment"></i> 5</span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="load-more">
+                    向下滑动查看更多留言 <i class="fas fa-arrow-down"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 页脚 ================= -->
+    <footer>
+        <div class="footer-wrap">
+            <div class="footer-logo">
+                <svg width="32" height="32" viewBox="0 0 48 48" fill="none">
+                    <rect width="48" height="48" rx="10" fill="#FF6B35"/>
+                    <path d="M14 16C10 20 10 28 14 32C18 36 24 34 28 28L36 16M14 16C10 20 10 28 14 32C18 36 24 34 28 28L36 16M14 16H32M36 16L28 28" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <span>黑料网社区</span>
+            </div>
+            <div class="footer-meta">
+                <span>© 2026 黑料网社区 HeiLiaoWang.Social</span>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            免责声明：本站内容仅供娱乐参考，不代表任何官方立场。部分信息来源于网络，请理性看待，勿盲目传播。
+        </div>
+    </footer>
+    <!-- ================= JavaScript ================= -->
+    <script>
+        // 粒子背景
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            const ctx = canvas.getContext('2d');
+            let width, height;
+            const particles = [];
+            const PARTICLE_COUNT = 28;
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * width;
+                    this.y = Math.random() * height;
+                    this.vx = (Math.random() - 0.5) * 0.4;
+                    this.vy = (Math.random() - 0.5) * 0.4;
+                    this.r = Math.random() * 2 + 0.5;
+                    this.o = Math.random() * 0.4 + 0.1;
+                }
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    if (this.x < 0 || this.x > width) this.vx *= -1;
+                    if (this.y < 0 || this.y > height) this.vy *= -1;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255,107,53,${this.o})`;
+                    ctx.fill();
+                }
+            }
+            function init() {
+                resize();
+                particles.length = 0;
+                for (let i = 0; i < PARTICLE_COUNT; i++) {
+                    particles.push(new Particle());
+                }
+            }
+            function connect() {
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 120) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(255,107,53,${0.12 * (1 - dist / 120)})`;
+                            ctx.lineWidth = 0.5;
+                            ctx.stroke();
+                        }
+                    }
+                }
+            }
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+                particles.forEach(p => {
+                    p.update();
+                    p.draw();
+                });
+                connect();
+                requestAnimationFrame(animate);
+            }
+            window.addEventListener('resize', resize);
+            init();
+            animate();
+        })();
+        // FAQ手风琴
+        (function() {
+            const items = document.querySelectorAll('.faq-item');
+            items.forEach((item, index) => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    items.forEach(i => i.classList.remove('active'));
+                    if (!isActive) {
+                        item.classList.add('active');
+                    } else {
+                        // allow closing
+                        item.classList.remove('active');
+                    }
+                    // 默认第一条展开
+                    if (index === 0 && !item.classList.contains('active')) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+            // 确保第一条默认展开
+            items.forEach((item, i) => {
+                if (i === 0) item.classList.add('active');
+            });
+        })();
+        // 淡入动画
+        (function() {
+            const fadeEls = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            fadeEls.forEach(el => observer.observe(el));
+        })();
+        // 导航栏滚动色变
+        (function() {
+            const nav = document.querySelector('.site-nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 80) {
+                    nav.style.background = 'rgba(18,18,30,0.95)';
+                    nav.style.boxShadow = '0 2px 20px rgba(0,0,0,0.3)';
+                } else {
+                    nav.style.background = 'rgba(18,18,30,0.85)';
+                    nav.style.boxShadow = 'none';
+                }
+            });
+        })();
+        // 提交留言按钮事件
+        document.querySelector('.btn-submit')?.addEventListener('click', function() {
+            const input = document.querySelector('.comment-form-wrap input');
+            const textarea = document.querySelector('.comment-form-wrap textarea');
+            if (textarea.value.trim() === '') {
+                textarea.style.borderColor = '#FF5F57';
+                textarea.focus();
+                return;
+            }
+            textarea.style.borderColor = '';
+            alert('留言提交成功！我们会尽快审核发布。');
+            textarea.value = '';
+            input.value = '';
+        });
+    </script>
+    <!-- ================= Schema结构化数据 ================= -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [{
+                "@type": "FAQPage",
+                "mainEntity": [{
+                    "@type": "Question",
+                    "name": "黑料网社区如何确保爆料可信度？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "平台实行三级审核机制，每篇爆料需经过初审、复审、终审三道关卡。支持匿名投稿但需通过AI反钓鱼验证，从源头降低恶意造谣概率。交叉信息比对系统自动识别矛盾内容，疑似虚假信息自动锁定待查。用户可以提交证据质疑已发爆料，平台承诺48小时内作出回应。每月对外公布谣言处理报告，接受全行业与社会监督。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "影视剧中番位之争到底在争什么？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "番位直接影响演员的薪酬待遇和后续商业代言价格。一番演员在宣传期需要承担更多路演与采访活动。双主演剧集的番位顺序代表各自动作团队的博弈结果。流量明星团队经常为番位与制作方谈判长达数月。中国电视剧制作协会曾多次倡议淡化番位概念。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "为什么高口碑剧集收视往往不理想？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "口碑传播存在信息茧房，好评只在特定圈层内传播。高口碑小成本剧缺乏宣发预算，无法触达泛受众群体。播出平台排播策略不当可能让好剧叫好不叫座。同期头部竞品抢占主流用户的收视时间窗口。部分评分网站存在刷分现象，真实口碑与评分有偏差。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "哪些影视作品幕后故事被大众误解？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "《西游记》一台摄像机的传说其实并不准确。王家卫即兴创作的说法被夸大了，他有详尽的手稿。《老友记》演员私下关系并没有剧中那么和谐。星战系列早期确实大量使用实物模型而非纯特效。宫崎骏退休声明已被重复了七次，每次都令人信以为真。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "如何识别影视剧营销套路？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "留意豆瓣开分时间：过早开分或过晚开分都有操作痕迹。观察微博热搜的话题词是否刻意煽情或引战。发现短时间内大量同质化好评出现在各大社区。追踪猫眼/淘票票评分与豆瓣评分的显著差异。关注核心影评人的内容是否充满模糊话术。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "影视剧中经典穿帮镜头有哪些？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "《权力的游戏》星巴克咖啡杯出现在临冬城宴会上。《甄嬛传》现代运动鞋意外入镜成为经典穿帮。老版《三国演义》某镜头中惊现电线杆。《变形金刚》机器人表面反射出工作人员身影。《V字仇杀队》地铁玻璃倒映出摄像机装置。"
+                    }
+                }]
+            }, {
+                "@type": "VideoObject",
+                "name": "精选视频合集 - 黑料网社区",
+                "description": "热门剧集深度解析、独家幕后直击、经典名场面盘点等精彩视频内容。",
+                "thumbnailUrl": "https://www.heiliaowang.social/default-cover.jpg",
+                "uploadDate": "2026-06-01T08:00:00+08:00"
+            }, {
+                "@type": "Article",
+                "name": "相关资讯 - 黑料网社区",
+                "description": "追踪影视行业最新动态，洞悉市场趋势变化，提供深度行业分析与独家报道。",
+                "datePublished": "2026-06-15T10:00:00+08:00",
+                "dateModified": "2026-06-15T12:00:00+08:00"
+            }]
+        }
+    </script>
+</body>
+</html>
